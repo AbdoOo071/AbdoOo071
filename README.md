@@ -24,4 +24,4 @@ I build and operate enterprise networks, and I am growing into **network automat
 - Building Python automation for network discovery and documentation
 - Open to Network Engineer opportunities in Egypt
 
-📫 Reach me on [LinkedIn](https://linkedin.com/in/abdelrahman-amr)
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/abdelrahman-amr-300510286/)
