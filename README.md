@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Abdelrahman Amr 👋
 
-<!--
-**AbdoOo071/AbdoOo071** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network Engineer** based in Cairo, Egypt, working in data-center network operations.
 
-Here are some ideas to get you started:
+I build and operate enterprise networks, and I am growing into **network automation** — turning repetitive discovery, documentation, and verification work into reliable tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Data-center & enterprise networking:** Cisco Nexus, Huawei, VLANs, STP, LACP/EtherChannel
+- **Fabric & WAN:** Cisco ACI, Huawei NCE-Fabric, DMVPN, EIGRP, BGP
+- **Network access & security:** Ivanti NAC, 802.1X
+- **Monitoring:** Zabbix, PRTG, Grafana
+- **Automation (learning in public):** Python, FastAPI, PostgreSQL, Docker, SSH-based read-only discovery
+
+## Featured work
+
+- **NetVident** — a network intelligence platform concept for automated, read-only network discovery, topology, and L2/L3 documentation. *(Private/commercial project; public demos use synthetic lab data only.)*
+- **Network automation labs** — small, documented labs and scripts from my GNS3 practice. *(Coming soon)*
+- **BGP study notes** — structured lab notes from my BGP BootCamp study. *(Coming soon)*
+
+## Currently
+
+- Deepening BGP through hands-on labs
+- Building Python automation for network discovery and documentation
+- Open to Network Engineer opportunities in Egypt
+
+📫 Reach me on [LinkedIn](https://linkedin.com/in/abdelrahman-amr)
