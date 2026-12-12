@@ -19,54 +19,57 @@ Network Engineer with production experience in **enterprise networking and data-
 
 Strong in incident handling, fault isolation, root-cause analysis, and ISP/vendor coordination, with OSPF, BGP, and MPLS L3VPN developed in lab environments.
 
-## Professional experience
+## About me
 
-### Network Administrator / Data Center Operations
-**Khwarizm Consulting** · Jun 2025 – Present  
-*Client: Office of the Prosecutor General (Public Prosecution), Egypt*
+I work in **network infrastructure and data-center operations** at **Khwarizm Consulting**, supporting a production environment across two sites. My day-to-day work sits where enterprise networking meets operations: keeping multi-vendor switching healthy, onboarding workloads and endpoints, controlling who can access the network, watching the environment for faults, and owning incidents through to resolution.
 
-- Administer multi-vendor **Cisco Nexus and Huawei** switching environments across two production sites.
-- Configure, verify, and troubleshoot network devices through console and SSH.
-- Provision VLANs on **Dell VxRail** node switches and trunk them to the gateway for VxRail workloads.
-- Configure and maintain VLANs, STP, and LACP port-channels for segmentation, capacity, and availability.
-- Deploy and troubleshoot **DMVPN with EIGRP** and maintain production static routing.
-- Monitor Cisco ACI fabric health and faults through APIC and track connected endpoints.
-- Build ACI access policies end to end, including VLAN pools, domains, interface policy groups, and AEPs.
-- Create ACI L3Out static routes connecting fabric segments with external networks.
-- Create VLANs and configure Layer 2 forwarding in **Huawei iMaster NCE-Fabric**.
-- Contributed to the production deployment of **Ivanti NAC**, including Active Directory and local authentication servers, user roles, Host Checker, user realms, and RADIUS-based VLAN assignment.
-- Deployed **802.1X** across switch ports in the environment.
-- Monitor availability and performance with **Zabbix, PRTG, and Grafana** and investigate alerts and anomalies.
-- Own network incidents and service requests end to end, from investigation and fault isolation through resolution.
-- Manage ISP and vendor tickets and coordinate with internal teams through service restoration.
+On the switching side, I administer **Cisco Nexus and Huawei** platforms — VLANs and network segmentation, STP, and LACP port-channels — and provision connectivity for **Dell VxRail** workloads. For routing and WAN connectivity, I deploy and troubleshoot **DMVPN with EIGRP** alongside production static routing.
 
-## Technical skills
+In the data-center fabric, I work with **Cisco ACI** through APIC: monitoring fabric health and faults, tracking endpoints, building access policies end to end — VLAN pools, domains, interface policy groups, and AEPs — and creating L3Out static routes to external networks. I also create VLANs and configure Layer 2 forwarding in **Huawei iMaster NCE-Fabric**.
 
-| Area | Skills |
+For network access, I contributed to the production deployment of **Ivanti NAC**, including Active Directory and local authentication servers, user roles, Host Checker, user realms, and RADIUS attributes that assign each role its VLAN, with **802.1X** deployed across the switch ports.
+
+Operationally, I monitor availability and performance with **Zabbix, PRTG, and Grafana**, investigate alerts to isolate faults, manage ISP and vendor tickets, and document incidents and configuration changes for reporting and knowledge transfer.
+
+## What I work with
+
+<div align="center">
+
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Huawei](https://img.shields.io/badge/Huawei-CF0A2C?style=for-the-badge&logo=huawei&logoColor=white)
+![Dell](https://img.shields.io/badge/Dell-007DB8?style=for-the-badge&logo=dell&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+| Area | Focus |
 | --- | --- |
-| **Routing & switching** | VLANs, network segmentation, STP, LACP / Port-Channel, DMVPN, EIGRP, static routing |
-| **Platforms** | Cisco Nexus, Huawei switches, Dell VxRail node switches |
-| **SDN & fabric** | Cisco ACI access policies, AEP, L3Out static routes, APIC monitoring, Huawei iMaster NCE-Fabric |
-| **Network access control** | Ivanti NAC, 802.1X, RADIUS attributes, Host Checker, user roles and realms |
-| **Monitoring & operations** | Zabbix, PRTG, Grafana, NOC monitoring, incident management, ticketing, ISP/vendor coordination |
-| **Lab / working knowledge** | OSPF, BGP, MPLS L3VPN, IPsec, ACLs, Linux and Windows Server administration |
+| **Data-center & enterprise networking** | Cisco Nexus, Huawei switching, VLANs, STP, LACP / Port-Channel, Dell VxRail connectivity |
+| **Fabric & SDN** | Cisco ACI access policies, AEP, L3Out, APIC monitoring, Huawei iMaster NCE-Fabric |
+| **Routing & WAN** | DMVPN, EIGRP, static routing; OSPF, BGP, and MPLS L3VPN in labs |
+| **Network access & security** | Ivanti NAC, 802.1X, RADIUS VLAN assignment, Host Checker |
+| **Monitoring & operations** | Zabbix, PRTG, Grafana, incident management, ISP/vendor coordination |
 
-## Technical project
+## Highlights
 
-### Multi-Site Enterprise WAN & MPLS Infrastructure — GNS3 Lab
+- Multi-vendor production operations across **two sites** on Cisco Nexus and Huawei platforms
+- End-to-end **Cisco ACI access-policy** builds and L3Out connectivity
+- Production **Ivanti NAC and 802.1X** deployment with role-based VLAN assignment
+- **DMVPN with EIGRP** deployment and troubleshooting in production
+- Incident ownership from first alert through root-cause analysis and resolution
 
-Designed and built a multi-site WAN lab simulating enterprise branches across Cairo, Alexandria, and Saudi Arabia. Configured MPLS L3VPN and MP-BGP (VPNv4) with OSPF for inter-site routing, integrated with DMVPN Phase 3 over IPsec for secure and redundant connectivity.
+## Lab work
 
-## Education
+### Multi-Site Enterprise WAN & MPLS Infrastructure — GNS3
 
-**Bachelor of Communication Engineering**  
-Higher Technological Institute (HTI), Sharkia, Egypt · 2019 – 2024  
-GPA: 2.82 — Very Good
+A multi-site WAN lab simulating enterprise branches across Cairo, Alexandria, and Saudi Arabia, built with MPLS L3VPN and MP-BGP (VPNv4), OSPF for inter-site routing, and DMVPN Phase 3 over IPsec for secure, redundant connectivity.
 
-Graduation project: *A Mobility Enhanced 6G Edge Computing Framework for Massive IoT Systems* — Grade A+
+## Education & training
 
-## Technical training
-
+- **Bachelor of Communication Engineering** — Higher Technological Institute (HTI), Sharkia, Egypt, 2019 – 2024 · GPA 2.82 (Very Good)
+- Graduation project: *A Mobility Enhanced 6G Edge Computing Framework for Massive IoT Systems* — Grade A+
 - **Cisco Data Center & SDN Track:** Cisco ACI and CCNP Data Center training, 2025 – Present
 - **Cisco Enterprise & Security Track:** CCNP Enterprise, CCNP Security, and CCNA training, 2022 – 2024
 
@@ -78,6 +81,8 @@ Arabic — Native · English — Professional working proficiency
 
 <div align="center">
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/abdelrahman-amr-300510286/)
+**Let's connect**
+
+[LinkedIn](https://www.linkedin.com/in/abdelrahman-amr-300510286/) · Cairo, Egypt
 
 </div>
